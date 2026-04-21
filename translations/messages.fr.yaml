@@ -1,0 +1,31 @@
+Dashboard: EvalWebV2
+Student: Etudiant
+Tp: TP
+UE: UE
+Result: Resultat
+User: Utilisateurs
+
+
+ROLE_USER: Utilisateur
+ROLE_ADMIN: Administrateur
+ROLE_PROF: Professeur
+ROLE_ETUD: Etudiant
+
+
+security:
+  email: E-mail
+  password: Mot de passe
+  remember-me: Se souvenir de moi
+  login: Se connecter
+  forgetten-password: Mot de passe oublié
+
+
+
+  reset-password: Récupérer le mot de passe
+  enter-email: Tapez votre E-mail
+  send-email:  Envoyez le lien pour récupérer le mot de passe
+  username: Nom et prénom de l'utilisateur
+  dont-have-account: Je n'ai pas de compte
+  register: S'inscrire
+  accept: J'accepte toutes 
+  terms: les conditions d'utilisation

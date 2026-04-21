@@ -1,0 +1,32 @@
+Dashboard: EvalWebV2
+Student: Student
+Tp: TP
+UE: UE
+Result: Result
+User: Users
+
+
+ROLE_USER: User
+ROLE_ADMIN: Administrator
+ROLE_PROF: Teacher
+ROLE_ETUD: Student
+
+
+security:
+  email: E-mail
+  password: Password
+  remember-me: Remember me
+  login: Login
+  forgetten-password: Forgot your password
+
+
+
+  reset-password: Reset Password
+  enter-email: Enter your email
+  send-email:  Send link to reset the password
+  username: Username
+  dont-have-account: I don't have account
+  register: Register me
+  accept: I accept all
+  terms: the terms
+  
